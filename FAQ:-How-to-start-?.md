@@ -8,3 +8,7 @@ Then enter your account details:
 
 
 You´ll be able to login from now.
+
+![Screenshot intro](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/24455818-0878-43bf-b572-0067a548745e)
+
+You´ll see the serverbuttons at intro menue too.
