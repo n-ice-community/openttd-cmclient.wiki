@@ -5,3 +5,4 @@ Change admin= to admin=1 and save before closing.
 Start openttd, go to a community server and open the community tools.<br>
 Enter your admin password:
 ![Screenshot admin menue](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/f3a33651-a11d-4f0b-9af3-41676f94477e)
+You´ll be able to login as admin from now.
