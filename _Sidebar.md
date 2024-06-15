@@ -1,1 +1,1 @@
-[How to start](https://github.com/n-ice-community/openttd-cmclient/wiki/FAQ:-How-to-start-%3F)
+**## [How to start](https://github.com/n-ice-community/openttd-cmclient/wiki/FAQ:-How-to-start-%3F)**
