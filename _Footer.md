@@ -1,1 +1,1 @@
-Join our website here: [n-ice.org](www.n-ice.org)
+Join our website here: [n-ice.org](http://www.n-ice.org)
