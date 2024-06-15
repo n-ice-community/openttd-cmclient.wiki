@@ -3,4 +3,5 @@ First do as same as [here](https://github.com/n-ice-community/openttd-cmclient/w
 Change admin= to admin=1 and save before closing.
 ![Screenshot config file edit](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/2159c6bf-4f0f-49a6-8697-688f05b41c04)
 Start openttd, go to a community server and open the community menue.<br>
-
+Enter your admin password:
+![Screenshot admin menue](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/f3a33651-a11d-4f0b-9af3-41676f94477e)
