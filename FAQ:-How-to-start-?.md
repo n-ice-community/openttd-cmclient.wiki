@@ -4,6 +4,7 @@ Download the client. Then start openttd, go to a community server and open the "
 
 Then enter your account details:
  
-![Screenshot account details](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/60efb17e-87b4-4b5b-bdaf-c2776653384f)
+![Screenshot account details edit](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/42e941d3-f8c6-44e1-83f3-5473a8f061f0)
+
 
 You´ll be able to login from now.
