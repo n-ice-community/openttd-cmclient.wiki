@@ -2,9 +2,9 @@ Download the client. Then start openttd ...
 
 ![Screenshot intro first edit](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/38a2df0e-3c72-427e-b54d-05a70fd4c616)
 
-... go to a community server and open the "community tools".
+... go to a community server and open the "login window".
 
-![Screenshot open menue](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/d644a3bd-1210-4409-8b23-6feaed10c072)
+![Screenshot open menue](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/8e9f16d0-42e5-434e-8c40-c84b188e6235)
 
 Then enter your account details:
  
