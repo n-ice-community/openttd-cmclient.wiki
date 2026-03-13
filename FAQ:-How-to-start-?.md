@@ -10,11 +10,12 @@ Download the client. Then start openttd ...
 
 Then enter your account details:
  
-![Screenshot account details edit](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/42e941d3-f8c6-44e1-83f3-5473a8f061f0)
+<img width="493" height="558" alt="acount_details" src="https://github.com/user-attachments/assets/30128e13-b3da-4742-adc0-dc609621e763" />
 
 
 You´ll be able to login from now.
 
-![Screenshot intro](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/24455818-0878-43bf-b572-0067a548745e)
+<img width="523" height="525" alt="client_15_x" src="https://github.com/user-attachments/assets/72339491-26c6-45c5-a056-3662abbdfb6c" />
+
 
 You´ll see the serverbuttons at intro menue too.
