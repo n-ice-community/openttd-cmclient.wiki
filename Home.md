@@ -1,3 +1,4 @@
 Welcome.
 
-![Screenshot intro](https://github.com/n-ice-community/openttd-cmclient/assets/65466645/bde9b24c-56ff-4cee-a1c8-68b5469ba4dc)
+<img width="523" height="525" alt="client_15_x" src="https://github.com/user-attachments/assets/c8998038-28ad-4040-9c11-8ad5a546852b" />
+
